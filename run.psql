@@ -1,0 +1,7 @@
+-- Запуск из базы postgres. При ошибке выполнение прекращается.
+\set ON_ERROR_STOP on
+\ir sql/00_database.sql
+\connect dbms_lab
+\ir sql/01_3nf.sql
+\ir sql/02_data_vault.sql
+\ir sql/03_demo.sql
